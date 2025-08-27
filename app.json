@@ -12,11 +12,17 @@
       "supportsTablet": true
     },
     "android": {
-      "adaptiveIcon": {
+      "adapxtiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.oppong.medigo",
+        "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBcDKi6gdb-9X1ii7rAJF_fGMIQwi1B-yE"
+        }
+      }
     },
     "web": {
       "bundler": "metro",
